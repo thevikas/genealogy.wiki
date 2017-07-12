@@ -15,13 +15,16 @@ I also have a lot more space time.
 
 Can generate genealogy tree using D3 in many ways.
 
-![](https://c1.staticflickr.com/5/4234/35041174134_724a7ba0e3_o_d.png)
 [Cluster Dendrogram](http://crm.zoho.com/crm/ShowTab.do?module=Contacts)
 
-[D3.js Drag and Drop, Zoomable](http://bl.ocks.org/robschmuecker/7880033)
+![](https://c1.staticflickr.com/5/4234/35041174134_724a7ba0e3_o_d.png)
 
-![](https://c1.staticflickr.com/5/4261/35041174554_e28b306602_o_d.png)
 [Radial Tidy Tree](https://bl.ocks.org/mbostock/4063550)
 
-![](https://c1.staticflickr.com/5/4239/35071238333_89ddbdcf4e_o_d.png)
+![](https://c1.staticflickr.com/5/4261/35041174554_e28b306602_o_d.png)
+
 [Coffee Flavour Wheel](https://www.jasondavies.com/coffee-wheel/)
+
+![](https://c1.staticflickr.com/5/4239/35071238333_89ddbdcf4e_o_d.png)
+
+[D3.js Drag and Drop, Zoomable](http://bl.ocks.org/robschmuecker/7880033)
